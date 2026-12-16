@@ -1,0 +1,58 @@
+.pricing-controls{display:grid;gap:14px}
+.pricing-controls-heading,.pricing-controls-footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.pricing-controls-heading .eyebrow{display:flex;align-items:center;gap:6px;color:#6274a8;font-size:9px;font-weight:750;letter-spacing:.1em}
+.pricing-controls-heading h2{margin:7px 0 4px;color:#2e3b55;font-size:18px}
+.pricing-controls-heading p{margin:0;color:#8490a2;font-size:11px;line-height:1.5}
+.pricing-owner-note{display:flex;align-items:center;gap:6px;flex:none;border:1px solid #d5ecdf;border-radius:20px;background:#f2fbf6;padding:8px 11px;color:#32805a;font-size:10px;font-weight:650}
+.pricing-section{display:grid;gap:12px;border:1px solid #e8ebf2;border-radius:12px;background:#fff;padding:16px;box-shadow:0 4px 15px #17284705}
+.pricing-section-title{display:flex;align-items:flex-start;gap:9px;color:#6073a9}
+.pricing-section-title>svg{flex:none;margin-top:1px}
+.pricing-section-title h3{margin:0;color:#384762;font-size:13px}
+.pricing-section-title p{margin:4px 0 0;color:#8993a3;font-size:10px;line-height:1.5}
+.pricing-tier-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pricing-tier-card{display:grid;align-content:start;gap:11px;min-width:0;border:1px solid #e7eaf1;border-top:3px solid #7487bf;border-radius:10px;background:#fbfcfe;padding:12px}
+.pricing-tier-b{border-top-color:#dfa354}
+.pricing-tier-c{border-top-color:#8f9aae}
+.pricing-tier-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pricing-tier-heading>span{color:#34425c;font-size:13px;font-weight:750}
+.pricing-tier-heading small{border-radius:20px;background:#f0f2f8;padding:4px 7px;color:#78849a;font-size:8px}
+.pricing-controls label{display:grid;gap:5px;color:#6d7a90;font-size:9px;font-weight:650}
+.pricing-controls input:not([type=checkbox]),.pricing-controls select,.pricing-controls textarea{width:100%;min-width:0;min-height:34px;border:1px solid #e2e7ef;border-radius:7px;background:#fff;padding:6px 8px;color:#3e4c64;font:inherit;font-size:10px}
+.pricing-controls label>small{color:#939cac;font-size:8px;font-weight:450}
+.pricing-tier-products,.pricing-tier-schemes{display:grid;gap:6px;min-width:0;margin:0;border:0;border-top:1px solid #e9edf3;padding:9px 0 0}
+.pricing-tier-products legend,.pricing-tier-schemes legend{padding:0 5px 0 0;color:#68758a;font-size:9px;font-weight:700}
+.pricing-tier-products>label,.pricing-tier-schemes>label{display:flex;align-items:flex-start;gap:7px;min-width:0;color:#55627a;font-size:9px;font-weight:500;cursor:pointer}
+.pricing-tier-products input[type=checkbox],.pricing-tier-schemes input[type=checkbox]{flex:none;margin:2px 0 0;accent-color:#5368aa}
+.pricing-tier-products>label>span{display:grid;gap:3px;min-width:0}
+.pricing-tier-products small,.pricing-tier-schemes>small{color:#929cad;font-size:8px}
+.pricing-tier-schemes>label>span{line-height:1.4}
+.pricing-retailer-list{display:grid;gap:7px}
+.pricing-retailer-row{display:grid;grid-template-columns:minmax(135px,1.3fr) repeat(3,minmax(125px,1fr));align-items:end;gap:10px;border:1px solid #edf0f5;border-radius:9px;background:#fcfcfd;padding:10px}
+.pricing-retailer-row>div{display:grid;align-self:center;gap:4px;min-width:0}
+.pricing-retailer-row>div b{overflow:hidden;color:#46546e;font-size:10px;text-overflow:ellipsis}
+.pricing-retailer-row>div small{color:#929cad;font-size:9px}
+.pricing-empty-retailers{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px dashed #dfe4ed;border-radius:9px;background:#fafbfc;padding:12px}
+.pricing-empty-retailers p{margin:0;color:#7f8a9b;font-size:10px;line-height:1.5}
+.pricing-empty-retailers .button{flex:none;min-height:32px;font-size:9px}
+.pricing-minimum-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.pricing-minimum-list>label{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #edf0f5;border-radius:8px;padding:8px}
+.pricing-minimum-list>label>span{display:grid;gap:3px;min-width:0;color:#4d5a72;font-size:9px;font-weight:650}
+.pricing-minimum-list>label>span small{overflow:hidden;color:#929cad;font-size:8px;font-weight:450;text-overflow:ellipsis;white-space:nowrap}
+.pricing-minimum-list input{max-width:90px}
+.pricing-freight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px}
+.pricing-pincode-field{grid-column:1/-1}
+.pricing-pincode-field textarea{resize:vertical;min-height:78px}
+.pricing-controls-footer{border:1px solid #e5e9f1;border-radius:10px;background:#f9faff;padding:11px 13px}
+.pricing-controls-footer>span{display:flex;align-items:center;gap:6px;color:#738097;font-size:9px}
+.pricing-controls-footer>span svg{flex:none;color:#6073a9}
+.pricing-controls-footer .button{min-height:35px;padding:0 12px;font-size:10px}
+.pricing-demo-warning{margin:0;color:#9b7954;font-size:9px;line-height:1.5}
+.pricing-toggle{display:flex!important;align-items:flex-start;gap:8px;color:#46546e!important;font-size:10px!important;cursor:pointer}
+.pricing-toggle input{flex:none;margin:2px 0 0;accent-color:#5368aa}
+.pricing-toggle>span{display:grid;gap:3px}
+.pricing-toggle small{color:#8e98a8;font-size:8px;font-weight:450}
+.pricing-autoquote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pricing-autoquote-grid fieldset{max-height:230px;overflow:auto}
+.pricing-autoquote-note{margin:0;border-radius:8px;background:#f8f9fc;padding:9px;color:#8792a3;font-size:9px;line-height:1.5}
+@media(max-width:850px){.pricing-tier-grid{grid-template-columns:1fr}.pricing-tier-card{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.pricing-tier-heading,.pricing-tier-products,.pricing-tier-schemes{grid-column:1/-1}.pricing-retailer-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pricing-controls-heading,.pricing-controls-footer{align-items:flex-start;flex-direction:column}.pricing-owner-note{align-self:flex-start}.pricing-section{padding:12px}.pricing-tier-card{grid-template-columns:1fr}.pricing-tier-heading,.pricing-tier-products,.pricing-tier-schemes{grid-column:auto}.pricing-retailer-row,.pricing-minimum-list,.pricing-freight-grid,.pricing-autoquote-grid{grid-template-columns:1fr}.pricing-pincode-field{grid-column:auto}.pricing-empty-retailers{align-items:flex-start;flex-direction:column}.pricing-controls-footer .button{align-self:stretch;justify-content:center}}

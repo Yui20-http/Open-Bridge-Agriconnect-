@@ -1,0 +1,19 @@
+{
+  "name": "orderbridge-ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n frontend,backend \"npm run dev -w @orderbridge/frontend\" \"npm run dev -w @orderbridge/backend\"",
+    "build": "npm run build -w @orderbridge/frontend",
+    "test": "npm test -w @orderbridge/backend",
+    "server": "npm run dev -w @orderbridge/backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

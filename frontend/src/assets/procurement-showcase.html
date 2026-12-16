@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#29251d">
+  <title>OrderBridge · One clear order</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      color: #eee2ca;
+      background: #29251d;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    * { box-sizing: border-box; }
+    html, body, #scene { width: 100%; height: 100%; min-height: 100%; margin: 0; }
+    body { overflow: hidden; }
+    .scene {
+      position: relative;
+      display: flex;
+      min-height: 520px;
+      height: 100%;
+      flex-direction: column;
+      overflow: hidden;
+      padding: clamp(22px, 5vw, 42px);
+      isolation: isolate;
+      background:
+        radial-gradient(ellipse at 63% 46%, #78684952, transparent 37%),
+        radial-gradient(ellipse at 14% 12%, #59604438, transparent 36%),
+        linear-gradient(150deg, #393429, #29251d 58%, #211e18);
+    }
+    .scene::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: repeating-linear-gradient(0deg, transparent 0 42px, #ffffff08 43px, transparent 44px);
+      content: "";
+      mask-image: linear-gradient(90deg, transparent, #000 45%, transparent);
+      opacity: .65;
+    }
+    .scene::after {
+      position: absolute;
+      z-index: 4;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+      content: "";
+      opacity: .14;
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+    }
+    .topline, .scene-footer { display: flex; align-items: center; justify-content: space-between; }
+    .topline { position: relative; z-index: 2; }
+    .wordmark { color: #dbc39c; font-size: 15px; font-style: italic; font-weight: 600; letter-spacing: -.03em; }
+    .location { color: #c5b79e; font: 9px/1.4 Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+    .showcase-content { position: relative; display: flex; flex: 1; min-height: 0; align-items: center; justify-content: center; }
+    .orbit {
+      position: absolute;
+      width: min(80%, 390px);
+      aspect-ratio: 1;
+      border: 1px solid #c3a47b28;
+      border-radius: 50%;
+      box-shadow: 0 0 0 24px #c3a47b0b, inset 0 0 0 27px #c3a47b0b;
+      animation: orbit-turn 32s linear infinite;
+    }
+    .orbit::after {
+      position: absolute;
+      top: 16%;
+      left: 18%;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #dbc39c;
+      box-shadow: 0 0 20px 6px #c3a47b6b;
+      content: "";
+    }
+    .order-note {
+      position: absolute;
+      z-index: 2;
+      top: 12%;
+      left: 0;
+      width: min(48%, 190px);
+      padding: 14px 15px;
+      border: 1px solid #eee2ca20;
+      border-radius: 12px;
+      background: #363127e8;
+      box-shadow: 0 16px 34px #100f0d44;
+      animation: float-note 6s ease-in-out infinite;
+    }
+    .note-label, .quote-heading, .quote-caption { color: #c5b79e; font: 8px/1.4 Arial, sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+    .order-note p { margin: 8px 0 0; color: #f0e5d1; font-size: 15px; line-height: 1.35; }
+    .cartons { position: relative; z-index: 1; display: flex; align-items: end; justify-content: center; width: min(100%, 380px); height: 234px; perspective: 700px; }
+    .carton {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      border: 1px solid #f1e2c34d;
+      color: #29251d;
+      text-align: center;
+      box-shadow: 0 24px 48px #0f0d0a57, inset 0 1px #fff8;
+      transform-style: preserve-3d;
+      animation: carton-rise 6s ease-in-out infinite;
+    }
+    .carton small { margin-bottom: 7px; font: 700 7px/1 Arial, sans-serif; letter-spacing: .17em; }
+    .carton strong { font-size: clamp(17px, 3vw, 25px); line-height: .96; }
+    .carton span { margin-top: 8px; font: 8px/1 Arial, sans-serif; letter-spacing: .08em; }
+    .carton-biscuit { z-index: 1; left: 15%; bottom: 22px; width: 112px; height: 145px; background: linear-gradient(140deg, #e6d4ad, #c8a874); transform: rotateY(-16deg) rotateZ(-5deg); }
+    .carton-noodles { z-index: 2; left: 38%; bottom: 0; width: 132px; height: 177px; background: linear-gradient(140deg, #cf9a55, #a9643d); color: #f5e8cd; animation-delay: -1.7s; transform: rotateY(8deg) rotateZ(2deg); }
+    .carton-home { z-index: 1; right: 9%; bottom: 24px; width: 112px; height: 143px; background: linear-gradient(140deg, #b0aa83, #78805e); animation-delay: -3.2s; transform: rotateY(17deg) rotateZ(5deg); }
+    .supplier-chip {
+      position: absolute;
+      z-index: 2;
+      right: 0;
+      top: 17%;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border: 1px solid #eee2ca20;
+      border-radius: 11px;
+      background: #363127e8;
+      color: #eee2ca;
+      font-size: 12px;
+      box-shadow: 0 12px 30px #100f0d3d;
+      animation: float-chip 7s ease-in-out infinite;
+    }
+    .supplier-chip i { display: grid; width: 23px; height: 23px; place-items: center; border-radius: 7px; background: #89946f; color: #24261e; font: 700 8px Arial, sans-serif; font-style: normal; }
+    .supplier-chip small { display: block; margin-top: 3px; color: #c5b79e; font: 8px Arial, sans-serif; }
+    .quote-card {
+      position: absolute;
+      z-index: 3;
+      right: 3%;
+      bottom: 3%;
+      width: min(63%, 250px);
+      padding: 15px;
+      border: 1px solid #e8dcc766;
+      border-radius: 13px;
+      background: #eee5d5;
+      color: #29251d;
+      box-shadow: 0 22px 50px #0f0d0a57;
+      animation: quote-arrive .9s cubic-bezier(.2,.78,.2,1) .25s both, float-quote 7s ease-in-out 1.2s infinite;
+    }
+    .quote-card .quote-heading { color: #77705f; }
+    .quote-total { display: flex; align-items: end; justify-content: space-between; margin: 8px 0; }
+    .quote-total strong { font-size: 26px; font-weight: 500; letter-spacing: -.04em; }
+    .recommended { display: inline-flex; align-items: center; gap: 5px; padding: 5px 7px; border-radius: 20px; background: #dce5d2; color: #43533c; font: 700 8px Arial, sans-serif; }
+    .quote-rule { height: 1px; background: #29251d1c; }
+    .quote-suppliers { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-top: 10px; color: #6f6a5e; font: 8px Arial, sans-serif; }
+    .quote-suppliers b { color: #39352c; font-size: 9px; }
+    .quote-caption { margin: 9px 0 0; color: #6c6a5d; font-size: 7px; letter-spacing: .1em; }
+    .scene-footer { position: relative; z-index: 2; gap: 12px; color: #c5b79e; font: 8px/1.4 Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .scene-footer span:last-child { display: inline-flex; align-items: center; gap: 6px; color: #dbc39c; }
+    .scene-footer i { width: 6px; height: 6px; border-radius: 50%; background: #89946f; box-shadow: 0 0 10px #89946f; }
+    @keyframes orbit-turn { to { transform: rotate(360deg); } }
+    @keyframes float-note { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-9px) rotate(0); } }
+    @keyframes float-chip { 0%, 100% { transform: translateY(0) rotate(2deg); } 50% { transform: translateY(8px) rotate(0); } }
+    @keyframes carton-rise { 0%, 100% { translate: 0 0; } 50% { translate: 0 -7px; } }
+    @keyframes quote-arrive { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes float-quote { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
+    @media (max-width: 520px) {
+      .scene { min-height: 450px; padding: 22px 18px; }
+      .showcase-content { margin: 12px -5px; }
+      .cartons { transform: scale(.88); }
+      .carton-biscuit { left: 10%; }
+      .carton-home { right: 4%; }
+      .order-note { top: 9%; width: 52%; padding: 11px; }
+      .order-note p { font-size: 13px; }
+      .supplier-chip { top: 19%; padding: 8px; font-size: 10px; }
+      .quote-card { right: 0; bottom: 3%; width: 69%; padding: 12px; }
+      .quote-total strong { font-size: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="scene" id="scene" aria-label="Animated illustration of a retailer comparing supplier quotes">
+    <div class="topline">
+      <span class="wordmark">OrderBridge</span>
+      <span class="location">A Mumbai pilot · Existing suppliers only</span>
+    </div>
+    <section class="showcase-content" aria-label="One retailer order becomes a supplier comparison">
+      <div class="orbit" aria-hidden="true"></div>
+      <article class="order-note">
+        <span class="note-label">One shop message</span>
+        <p>“10 cartons biscuits, 5 noodles…”</p>
+      </article>
+      <div class="cartons" aria-hidden="true">
+        <div class="carton carton-biscuit"><small>DAILY ESSENTIALS</small><strong>GOOD<br>BISCUITS</strong><span>10 CARTONS</span></div>
+        <div class="carton carton-noodles"><small>QUICK RESTOCK</small><strong>MASALA<br>NOODLES</strong><span>5 CARTONS</span></div>
+        <div class="carton carton-home"><small>HOME CARE</small><strong>FRESH<br>WASH</strong><span>20 PACKS</span></div>
+      </div>
+      <div class="supplier-chip"><i>ST</i><span>Sharma Traders<small>Quote confirmed · 10:42 am</small></span></div>
+      <article class="quote-card">
+        <span class="quote-heading">Landed quote · all charges included</span>
+        <div class="quote-total"><strong>Rs 8,460</strong><span class="recommended">✦ Recommended</span></div>
+        <div class="quote-rule"></div>
+        <div class="quote-suppliers"><span><b>3</b> suppliers invited</span><span>Freight + GST included</span></div>
+        <p class="quote-caption">Best balance of price and confirmed delivery · You decide</p>
+      </article>
+    </section>
+    <footer class="scene-footer"><span>Your order stays yours</span><span><i></i> Retailer approval required</span></footer>
+  </main>
+</body>
+</html>

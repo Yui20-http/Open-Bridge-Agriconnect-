@@ -1,0 +1,218 @@
+.workspace-content,
+.page-heading,
+.page-heading>div,
+.panel,
+.panel-heading,
+.supplier-page,
+.supplier-welcome,
+.supplier-welcome-copy,
+.supplier-trust,
+.supplier-analytics,
+.messages-layout,
+.order-editor-grid,
+.comparison-page,
+.approve-page {
+  min-width: 0;
+}
+
+.page-heading {
+  flex-wrap: wrap;
+}
+
+.page-heading>div {
+  flex: 1 1 280px;
+}
+
+.page-heading>.button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.panel-heading>div {
+  min-width: 0;
+}
+
+.panel-heading h2,
+.panel-heading p {
+  overflow-wrap: anywhere;
+}
+
+.comparison-table-wrap,
+.table-scroll,
+.catalogue-table,
+.line-items-table,
+.rfq-product-editor {
+  max-width: 100%;
+}
+
+@media (max-width: 1050px) {
+  .order-editor-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.22s ease;
+    width: min(280px, 84vw);
+    box-shadow: 10px 0 35px #17234412;
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .mobile-menu {
+    display: grid;
+  }
+
+  .mobile-backdrop {
+    position: fixed;
+    z-index: 25;
+    inset: 0;
+    display: block;
+    border: 0;
+    background: #111b3c70;
+  }
+
+  .app-main {
+    min-width: 0;
+    margin-left: 0;
+  }
+
+  .app-topbar {
+    justify-content: flex-start;
+    min-width: 0;
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .topbar-actions {
+    min-width: 0;
+    margin-left: auto;
+    gap: 8px;
+  }
+
+  .workspace-content {
+    padding: 24px 20px 88px;
+  }
+
+  .bottom-nav {
+    position: fixed;
+    z-index: 20;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    height: calc(59px + env(safe-area-inset-bottom));
+    justify-content: space-around;
+    padding: 5px 7px env(safe-area-inset-bottom);
+    border-top: 1px solid #e6e9f0;
+    background: #fff;
+  }
+
+  .bottom-link {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    color: #929bad;
+    font-size: 8px;
+  }
+
+  .bottom-link.active {
+    color: #40598f;
+  }
+
+  .bottom-link span {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .workspace-content {
+    padding: 20px 15px calc(78px + env(safe-area-inset-bottom));
+  }
+
+  .page-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .page-heading>div {
+    flex-basis: 100%;
+  }
+
+  .page-heading>.button {
+    min-height: 34px;
+    max-width: 100%;
+    font-size: 9px;
+  }
+
+  .supplier-in-app .page-heading>.button {
+    width: auto;
+    max-width: none;
+    flex: 0 0 auto;
+  }
+
+  .line-items-head,
+  .line-item-row {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: 5px;
+  }
+
+  .line-item-row>* {
+    min-width: 0;
+  }
+
+  .line-brand b,
+  .line-brand small {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .line-item-row select,
+  .quantity-control input,
+  .quantity-control select {
+    min-width: 0;
+    padding-right: 2px;
+    padding-left: 2px;
+  }
+
+  .supplier-welcome {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .supplier-user {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .retailer-trust-actions,
+  .supplier-trust,
+  .supplier-analytics,
+  .analytics-card,
+  .trust-section {
+    min-width: 0;
+  }
+
+  .retailer-substitution-review,
+  .quick-start,
+  .supplier-next-step {
+    min-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar {
+    transition-duration: 0.01ms;
+  }
+}

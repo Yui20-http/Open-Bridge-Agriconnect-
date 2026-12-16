@@ -1,0 +1,63 @@
+.supplier-khata-card{display:grid;gap:15px;padding:19px;border:1px solid #e7eaf1;border-radius:15px;background:#fff;box-shadow:0 6px 20px #17284706}
+.khata-heading,.khata-form-heading,.khata-form-actions,.khata-payment-row,.direct-upi-payment{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.khata-heading .eyebrow{display:flex;align-items:center;gap:6px;color:#6577a7}
+.khata-heading h3{margin:6px 0 4px;color:#2d3a56;font:750 16px 'Manrope',sans-serif}
+.khata-heading p{max-width:620px;margin:0;color:#7e899d;font-size:10px;line-height:1.55}
+.khata-export{flex:none;min-height:34px;padding:0 10px;font-size:9px}
+.khata-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.khata-summary>div{display:grid;gap:5px;padding:12px;border:1px solid #edf0f5;border-radius:10px;background:#fafbfc}
+.khata-summary span{display:flex;align-items:center;gap:5px;color:#78849a;font-size:9px}
+.khata-summary b{color:#344361;font:750 16px 'Manrope',sans-serif}
+.khata-summary small{color:#929bad;font-size:8px}
+.khata-form{display:grid;gap:12px;padding:14px;border:1px solid #e9edf3;border-radius:12px;background:#fcfcfd}
+.khata-verification-note{margin:0;color:#848fa1;font-size:8px;line-height:1.45}
+.khata-form-heading>div{display:grid;gap:4px}
+.khata-form-heading>div>b{color:#35435f;font-size:11px}
+.khata-form-heading>div>small{color:#8792a3;font-size:9px}
+.khata-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.khata-fields label{display:grid;gap:5px;color:#727e93;font-size:9px;font-weight:650}
+.khata-fields input{width:100%;min-width:0;height:35px;padding:0 9px;border:1px solid #e1e6ee;border-radius:8px;background:#fff;color:#34415d;font-size:10px}
+.khata-fields input:focus{border-color:#9cabc8}
+.khata-form-actions>span{color:#758099;font-size:10px}
+.khata-form-actions>span>b{margin-left:5px;color:#344361;font-size:12px}
+.khata-form-actions .button{min-height:34px;padding:0 11px;font-size:9px}
+.khata-credit-alert{display:flex;align-items:flex-start;gap:9px;padding:11px 12px;border:1px solid #f1d5bc;border-radius:9px;background:#fff8f1;color:#a95f2c}
+.khata-credit-alert>svg{flex:none;margin-top:1px}
+.khata-credit-alert span{display:grid;gap:3px}
+.khata-credit-alert b{font-size:10px}
+.khata-credit-alert small{color:#8f725b;font-size:9px;line-height:1.45}
+.khata-payment-row{align-items:stretch}
+.direct-upi-payment{justify-content:flex-start;flex:1;min-width:0;padding:12px;border:1px solid #e7ecf2;border-radius:11px;background:#f9fafc}
+.direct-upi-qr,.direct-upi-qr-placeholder{display:grid;width:112px;height:112px;flex:none;place-items:center;border:1px solid #e9edf3;border-radius:8px;background:white}
+.direct-upi-qr{padding:5px}
+.direct-upi-qr-placeholder{color:#8994a6;font-size:8px}
+.direct-upi-copy{display:grid;justify-items:start;gap:6px;min-width:0}
+.khata-eyebrow{color:#7380a0;font-size:7px;font-weight:800;letter-spacing:.1em}
+.direct-upi-copy>b{color:#344361;font:750 16px 'Manrope',sans-serif}
+.direct-upi-copy>small{overflow-wrap:anywhere;color:#7d899d;font-size:9px}
+.direct-upi-copy .button{min-height:31px;padding:0 9px;font-size:9px}
+.direct-upi-copy .upi-note{max-width:270px;color:#929bad;font-size:8px;line-height:1.4}
+.upi-unavailable{flex:1;margin:0;padding:14px;border:1px dashed #dfe4ec;border-radius:9px;color:#808b9d;font-size:9px;line-height:1.5}
+.khata-reminder{display:grid;align-content:start;justify-items:start;gap:8px;flex:1;min-width:0;padding:13px;border:1px solid #e7ecf2;border-radius:11px;background:#fff}
+.khata-reminder p{margin:0;color:#657189;font-size:9px;line-height:1.6}
+.khata-reminder .button{min-height:31px;padding:0 9px;font-size:9px}
+.khata-reminder>small{color:#a67a46;font-size:8px;line-height:1.45}
+.khata-empty{display:flex;align-items:center;gap:10px;padding:14px;border:1px dashed #dfe4ec;border-radius:10px;color:#8490a2}
+.khata-empty>span{display:grid;gap:4px}
+.khata-empty b{color:#586680;font-size:10px}
+.khata-empty small{font-size:9px;line-height:1.45}
+.khata-table-wrap{overflow:auto}
+.khata-table{width:100%;border-collapse:collapse;white-space:nowrap}
+.khata-table th{padding:9px 8px;border-block:1px solid #eef0f4;background:#fafbfc;color:#929bad;font-size:7px;font-weight:800;letter-spacing:.07em;text-align:left}
+.khata-table td{padding:10px 8px;border-bottom:1px solid #f0f2f5;color:#68748b;font-size:9px}
+.khata-table td:first-child>b{display:block;color:#4a5874;font-size:9px}
+.khata-table td:first-child>small{display:block;margin-top:3px;color:#929bad;font-size:7px}
+.khata-table .khata-balance{color:#334260;font-weight:750;font-variant-numeric:tabular-nums}
+.khata-table .receivable-status{font-size:7px}
+.receivable-status.partial{background:#edf3ff;color:#536c9e}
+.receivable-status.pending{background:#f1f3f7;color:#69758c}
+.receivable-status.due-today{background:#fff2e6;color:#c07731}
+.khata-disclaimer{display:flex;align-items:flex-start;gap:6px;margin:0;color:#8b95a6;font-size:8px;line-height:1.5}
+.khata-disclaimer svg{flex:none;color:#43815f}
+@media(max-width:850px){.khata-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.khata-payment-row{flex-direction:column}}
+@media(max-width:600px){.supplier-khata-card{gap:12px;padding:14px;border-radius:13px}.khata-heading{align-items:flex-start;flex-direction:column}.khata-heading h3{font-size:14px}.khata-summary{grid-template-columns:1fr 1fr}.khata-summary>div:last-child{grid-column:span 2}.khata-summary b{font-size:14px}.khata-form{padding:11px}.khata-form-heading{align-items:flex-start}.khata-form-actions{align-items:flex-start;flex-direction:column}.khata-form-actions .button{width:100%}.direct-upi-payment{gap:10px;padding:10px}.direct-upi-qr,.direct-upi-qr-placeholder{width:92px;height:92px}.khata-table{min-width:720px}}

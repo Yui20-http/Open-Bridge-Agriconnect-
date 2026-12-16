@@ -1,0 +1,11 @@
+.supplier-trusted-retailer{display:grid;grid-column:1/-1;gap:4px;width:100%;margin-top:5px;color:#77849a;font-size:8px;cursor:default}
+.supplier-trusted-retailer>select{width:100%;height:30px;border:1px solid #e1e6ef;border-radius:6px;background:#fff;padding:0 7px;color:#526078;font-size:9px}
+
+.order-details-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(92px,.75fr);gap:10px;margin:12px 0}
+.order-details-fields>label{display:grid;align-content:start;gap:6px;min-width:0;color:#778197;font-size:10px;font-weight:650}
+.order-details-fields input{width:100%;min-width:0;height:36px;border:1px solid #e2e6ee;border-radius:8px;background:#fff;padding:0 9px;color:#3e4b62;font-size:10px}
+.order-details-fields input:focus{border-color:#687abc;outline:2px solid #eef0fb}
+
+@media(max-width:600px){
+  .order-details-fields{grid-template-columns:1fr;gap:9px}
+}

@@ -1,0 +1,31 @@
+.live-order-tracking{margin-bottom:16px;padding:17px}.live-order-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}.live-order-heading h2{margin:5px 0 0;color:#25314a;font-size:15px}.live-order-heading p{margin:4px 0 0;color:#8993a3;font-size:10px}.live-order-tracking>.button{min-height:35px;font-size:10px}
+.live-order-controls{display:flex;align-items:center;gap:10px}.live-order-controls label{display:grid;gap:4px;color:#647188;font-size:9px;font-weight:700}.live-order-controls select{min-width:190px;min-height:34px;border:1px solid #e2e7ef;border-radius:7px;background:#fff;padding:6px 8px;color:#35415a;font:inherit;font-size:10px}
+.retailer-substitution-review{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:4px 0 12px;border:1px solid #f0dfbd;border-radius:10px;background:#fffbf2;padding:12px}.retailer-substitution-review>div:first-child{display:grid;gap:4px}.retailer-substitution-review b{color:#76571e;font-size:11px}.retailer-substitution-review p,.retailer-substitution-review small{margin:0;color:#86785b;font-size:10px;line-height:1.45}.retailer-substitution-review>div:last-child{display:flex;flex-wrap:wrap;gap:7px}.retailer-substitution-review .button{min-height:32px;padding:0 10px;font-size:9px}.retailer-order-document{display:grid;gap:3px;margin:4px 0 10px;border:1px solid #e6eaf1;border-radius:8px;background:#fafbfe;padding:9px 11px}.retailer-order-document b{color:#3f4b64;font-size:10px}.retailer-order-document span{color:#8792a3;font-size:9px}
+.retailer-order-document .delivery-proof-image{max-width:min(100%,480px);max-height:320px;margin-top:6px;border:1px solid #e2e7ef;border-radius:7px;object-fit:contain}
+@media(max-width:580px){.live-order-heading{align-items:flex-start}.live-order-controls{align-items:flex-end;flex-direction:column}.live-order-controls select{min-width:0;max-width:170px}}
+.retailer-payment-card{display:grid;gap:12px;margin:4px 0 12px;padding:12px;border:1px solid #e6eaf1;border-radius:10px;background:#fafbfe}
+.retailer-payment-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.retailer-payment-heading>div{display:grid;gap:4px}
+.retailer-payment-heading b{color:#3f4b64;font-size:11px}
+.retailer-payment-heading span{color:#8792a3;font-size:9px}
+.retailer-payment-heading .retailer-payment-balance{color:#344767;font-size:10px;font-weight:750}
+.retailer-invoice-match{display:grid;gap:8px;margin:0 0 15px;border:1px solid #dcebe1;border-radius:10px;background:#f6fbf7;padding:12px 14px;color:#407b55}
+.retailer-invoice-match>div{display:grid;gap:4px}
+.retailer-invoice-match b{font-size:10px}
+.retailer-invoice-match span,.retailer-invoice-match li{color:#687e6f;font-size:9px;line-height:1.55}
+.retailer-invoice-match ul{display:grid;gap:5px;margin:0;padding-left:17px}
+.retailer-invoice-match.has-mismatch{border-color:#f0d7d0;background:#fff8f6;color:#9e4b40}
+.retailer-invoice-match.has-mismatch span,.retailer-invoice-match.has-mismatch li{color:#865e58}
+@media(max-width:600px){.retailer-substitution-review{align-items:flex-start;flex-direction:column}.retailer-substitution-review>div:last-child{width:100%}}
+.retailer-first-run{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:22px;margin-bottom:16px;padding:17px}
+.retailer-first-run h2{margin:5px 0;color:#293752;font-size:15px}
+.retailer-first-run p{margin:0;color:#8792a3;font-size:10px;line-height:1.55}
+.retailer-first-run ol{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:0;list-style:none}
+.retailer-first-run li{display:flex;align-items:center;gap:7px;min-width:0;border:1px solid #edf0f5;border-radius:8px;padding:8px}
+.first-run-check{display:grid;flex:none;width:21px;height:21px;place-items:center;border:1px solid #e0e5ef;border-radius:50%;color:#8993a5;font-size:9px;font-weight:700}
+.first-run-check.done{border-color:#d6eadc;background:#eef8f0;color:#43845b}
+.retailer-first-run li>a{overflow:hidden;color:#52617d;font-size:9px;font-weight:700;text-overflow:ellipsis;white-space:nowrap}
+.retailer-first-run li>a:hover{color:#465e9a}
+.retailer-first-run li small{margin-left:auto;color:#4d8b63;font-size:8px;font-weight:700}
+@media(max-width:700px){.retailer-first-run{grid-template-columns:1fr;gap:13px}.retailer-first-run ol{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.retailer-first-run ol{grid-template-columns:1fr}}

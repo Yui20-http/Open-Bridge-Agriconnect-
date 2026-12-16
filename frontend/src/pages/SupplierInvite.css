@@ -1,0 +1,27 @@
+.supplier-invite-page{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:22px 18px 18px;background:radial-gradient(ellipse at 12% 2%,#edf2ff 0,transparent 35%),linear-gradient(160deg,#fafbfe,#f6f7fb);color:#293650}
+.supplier-invite-page>header,.supplier-invite-page>footer{display:flex;width:min(100%,980px);align-items:center;justify-content:space-between}
+.supplier-invite-page>header{min-height:42px}
+.supplier-invite-page>header>span{display:flex;align-items:center;gap:6px;color:#808c9f;font-size:9px}
+.supplier-invite-page>header>span svg{color:#7385b8}
+.supplier-invite-card{width:min(100%,445px);margin:auto;padding:30px;border:1px solid #e7eaf1;border-radius:18px;background:#fff;box-shadow:0 16px 46px #26385d0d}
+.supplier-invite-icon{display:grid;width:48px;height:48px;margin-bottom:16px;place-items:center;border:1px solid #e5eaf5;border-radius:15px;background:#f2f5fc;color:#5e73b1}
+.supplier-invite-card>.eyebrow{color:#6b7baa;font-size:9px;font-weight:750;letter-spacing:.08em}
+.supplier-invite-card h1{margin:8px 0;color:#25324b;font-size:24px;letter-spacing:-.7px;line-height:1.2}
+.supplier-invite-card>p{color:#7d899d;font-size:11px;line-height:1.6}
+.supplier-invite-card form{display:grid;gap:9px;margin:22px 0 0}
+.supplier-invite-card form>label{color:#69768b;font-size:10px;font-weight:700}
+.supplier-invite-card form>input{height:42px;border:1px solid #e1e6ef;border-radius:9px;padding:0 12px;color:#34415a;font-size:12px}
+.supplier-invite-card form>input:focus{border-color:#687abc;outline:2px solid #eef0fb}
+.supplier-invite-card form>.button{justify-content:center;min-height:40px;margin-top:3px}
+.supplier-invite-success{display:flex;gap:10px;margin:18px 0;padding:12px;border:1px solid #d5ecdf;border-radius:10px;background:#f3fbf6;color:#38855c}
+.supplier-invite-success>svg{flex:none}
+.supplier-invite-success>div{display:grid;gap:4px}
+.supplier-invite-success b{font-size:11px}
+.supplier-invite-success span{color:#718c7d;font-size:9px;line-height:1.5}
+.supplier-invite-success a{display:flex;align-items:center;gap:4px;margin-top:3px;color:#4f679f;font-size:9px;font-weight:650;text-decoration:none}
+.supplier-invite-success a:hover{text-decoration:underline}
+.supplier-invite-promise{display:flex;align-items:center;gap:7px;margin-top:18px;color:#62724f;font-size:9px}
+.supplier-invite-promise svg{flex:none;color:#6b9b76}
+.supplier-invite-demo-note{margin:14px 0 0!important;padding-top:12px;border-top:1px solid #eef0f4;color:#959eac!important;font-size:8px!important}
+.supplier-invite-page>footer{justify-content:center;padding-top:18px;color:#959eac;font-size:9px;text-align:center}
+@media(max-width:500px){.supplier-invite-page{padding:14px}.supplier-invite-card{padding:22px}.supplier-invite-card h1{font-size:21px}}
